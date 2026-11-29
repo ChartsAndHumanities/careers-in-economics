@@ -1,0 +1,17 @@
+# Private workflow files
+workflow_instructions_for_AI.md
+workflow_jobs_URLs.csv
+workflow_report.md
+workflow_taxonomy_career_stage.csv
+workflow_taxonomy_organisations.csv
+
+# Manual vacancy sources
+workflow_manual_sources/
+
+# Working notes and archive
+ongoing_work.md
+git_instructions.txt
+1 - archive/
+
+# VS Code workspace file
+careers-in-economics-workspace.code-workspace

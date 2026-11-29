@@ -1,0 +1,374 @@
+/* ========================================
+   Economics Opportunities
+   Editorial stylesheet
+   ======================================== */
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #20201e;
+  --muted: #66645f;
+  --paper: #faf9f6;
+  --rule: #ccc7bc;
+  --accent: #7a2131;
+  --accent-dark: #561623;
+}
+body {
+  margin: 0;
+  padding: 56px 24px 72px;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+/* ---------- Masthead ---------- */
+h1,
+h2,
+.job-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+h1 {
+  max-width: 980px;
+  margin: 0 auto 10px;
+  color: #171716;
+  font-size: clamp(2.5rem, 6vw, 4.4rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+body > h2 {
+  max-width: 980px;
+  margin: 0 auto 34px;
+  padding-bottom: 30px;
+  border-bottom: 3px solid var(--accent);
+  color: #55524d;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+/* ---------- Hero image ---------- */
+.hero {
+  max-width: 980px;
+  height: 220px;
+  margin: 0 auto 38px;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(70, 15, 30, 0.05) 0%,
+      rgba(70, 15, 30, 0.35) 50%,
+      rgba(70, 15, 30, 0.90) 100%
+    ),
+    url("images/top-image.jpg");
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-content {
+  width: 100%;
+  padding: 28px 52px;
+}
+.hero h1 {
+  max-width: 850px;
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: clamp(2.7rem, 6vw, 4.8rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+.hero h2 {
+  max-width: 700px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+/* ---------- Photo credit ---------- */
+.site-footer {
+  max-width: 980px;
+  margin: 50px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.site-footer p {
+  margin: 0;
+}
+.site-footer a {
+  color: inherit;
+}
+.site-footer a:hover {
+  color: var(--accent);
+}
+/* ---------- Controls ---------- */
+.filters,
+.sort-controls,
+#status,
+#jobs {
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  margin-bottom: 18px;
+}
+.filter-button,
+.sort-button {
+  padding: 5px 0 4px;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: #4b4945;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.filter-button:hover,
+.sort-button:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.filter-button.active,
+.sort-button.active {
+  background: transparent;
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.filter-button:focus-visible,
+.sort-button:focus-visible,
+.job-link:focus-visible {
+  outline: 3px solid rgba(122, 33, 49, 0.22);
+  outline-offset: 4px;
+}
+.sort-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 18px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+.sort-label {
+  margin-right: 4px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+/* ---------- Vacancy count ---------- */
+#status {
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+/* ---------- Vacancy list ---------- */
+#jobs {
+  border-top: 1px solid #9d998f;
+}
+/* ---------- Hyperlinked job titles ---------- */
+.job-title-link {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.job-title-link:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.job-title-link:focus-visible {
+  outline: 3px solid rgba(122, 33, 49, 0.22);
+  outline-offset: 4px;
+}
+/* ---------- Individual vacancy ---------- */
+.job-card {
+  margin: 0;
+  padding: 32px 0 34px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  box-shadow: none;
+}
+.job-card h2 {
+  max-width: none;
+  margin: 0 0 8px;
+  color: #181817;
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+}
+/* ---------- Vacancy metadata ---------- */
+.job-meta {
+  margin: 3px 0;
+  color: #55524d;
+  font-size: 0.87rem;
+  line-height: 1.52;
+}
+.job-meta strong {
+  color: #2d2c29;
+  font-weight: 700;
+}
+/* ---------- Vacancy description ---------- */
+.job-summary {
+  max-width: 760px;
+  margin: 18px 0 0;
+  color: #33322f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.03rem;
+  line-height: 1.72;
+}
+/* ---------- Vacancy link ---------- */
+.job-link {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 0 0 3px;
+  background: transparent;
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
+  border-radius: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.job-link::after {
+  content: "  →";
+}
+.job-link:hover {
+  background: transparent;
+  color: var(--accent-dark);
+  border-bottom-color: var(--accent-dark);
+}
+/* ---------- Smaller screens ---------- */
+@media (max-width: 700px) {
+  body {
+    padding: 30px 16px 48px;
+  }
+  .hero {
+    height: 220px;
+    margin-bottom: 38px;
+  }
+  .hero-content {
+    padding: 28px;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero h2 {
+    font-size: 1rem;
+  }
+  .filters {
+    gap: 8px;
+  }
+  .filter-button {
+    font-size: 0.86rem;
+  }
+  .job-card {
+    padding: 21px 0;
+  }
+  .job-card h2 {
+    font-size: 1.18rem;
+  }
+  .job-summary {
+    font-size: 1rem;
+  }
+}
+/* ---------- Read more / Show less ---------- */
+.read-more-button {
+  margin-top: 8px;
+  padding: 0 0 2px;
+  border: 0;
+  border-bottom: 1px solid var(--accent);
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.read-more-button:hover {
+  color: var(--accent-dark);
+  border-bottom-color: var(--accent-dark);
+}
+.read-more-button:focus-visible {
+  outline: 3px solid rgba(122, 33, 49, 0.22);
+  outline-offset: 4px;
+}
+.site-footer {
+  max-width: 980px;
+  margin: 50px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* ---------- No vacancies message ---------- */
+
+.no-vacancies {
+  margin: 24px 0;
+  color: #55524d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.03rem;
+  line-height: 1.72;
+}
+
+/* ---------- Bottom image strip ---------- */
+.bottom-image {
+  max-width: 980px;
+  height: 20px;
+  margin: 45px auto 0;
+  background:
+    linear-gradient(
+      to right,
+      rgba(70, 15, 30, 0.15),
+      rgba(70, 15, 30, 0.65)
+    ),
+    url("images/top-image.jpg");
+  background-size: cover;
+  background-position: center top;
+}
+/* ---------- Site footer ---------- */
+.site-footer a {
+  color: inherit;
+}
+.site-footer a:hover {
+  color: var(--accent);
+}
+.site-footer p {
+  margin: 0 0 8px;
+}
+.site-footer p:last-child {
+  margin-bottom: 0;
+}
