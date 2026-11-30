@@ -22,11 +22,5 @@ images/rafael-garcin-feB6ARCG2Qo-unsplash.af
 images/rafael-garcin-feB6ARCG2Qo-unsplash.af~lock~
 images/rafael-garcin-feB6ARCG2Qo-unsplash.jpg
 
-# workflow files previous
-workflow_files_previous\workflow_instructions_for_AI.md
-workflow_files_previous\workflow_jobs_URLs.csv
-workflow_files_previous\workflow_jobs.json
-workflow_files_previous\workflow_report.md
-workflow_files_previous\workflow_taxonomy_career_stage.csv
-workflow_files_previous\workflow_taxonomy_organisations.csv
-
+# workflow files previous folder
+workflow_files_previous\
