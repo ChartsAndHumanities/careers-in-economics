@@ -7,14 +7,15 @@
 -- Get whatever URLs for jobs you want to include
 -- Add the URLs to the bottom of the workflow_jobs_URLs.csv file
 -- Open the Copilot thread
--- Using File Explore, copy the six files with the word "workflow_" in the file name and tell Copilot "Run workflow"
+-- Using File Explorer, copy the six files with the word "workflow_" in the file name and tell Copilot "Run workflow"
 -- Copy (keep the originals in the main folder) the six files into the "workflow_files_previous" folder
 -- Download the resulting files that Copilot produces
 -- Copy the downloaded files into main folder
 -- Read the "workflow_report.md" file. If there is any issue with any of the jobs, then I will need to save a PDF copy
     -- For now, I need to upload any PDFs that I have downloaded to the Copilot thread
     -- Ask Copilot to run the workflow again, taking stock of the PDFs
--- (if necessary) copy the downloaded files into the main folder again 
+-- (if necessary) copy the downloaded files into the main folder again
+-- move any PDFs of the jobs into the "processed" folder within the "workflow_manual_sources" folder
 -- test the website locally
     -- use the "Go live" function from the Live Server extension (you can also ask an AI tool about getting a Python engine to do the job instead)
 -- Send whichever files you need to GitHub (https://chartsandhumanities.github.io/careers-in-economics/), using these commands in the terminal

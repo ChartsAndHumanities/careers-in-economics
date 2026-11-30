@@ -396,7 +396,7 @@ sortButtons.forEach(button => {
 /*
  * Load the vacancy data.
  */
-fetch("workflow_jobs.json")
+fetch(`workflow_jobs.json?v=${Date.now()}`)
 
   .then(response => {
 
